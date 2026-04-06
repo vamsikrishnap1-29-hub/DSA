@@ -1,7 +1,7 @@
-Name : Palleboyina Vamsi Krishna
+Name : Chagam Riteeswar Reddy
 
-ID : CDS/2025/1156
+ID : CDS/2025/1125
 
-Course : PDS Lab
+Course : Data Structures
 
 Assignment : 2
